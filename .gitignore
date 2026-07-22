@@ -1,0 +1,9 @@
+/node_modules
+
+db/app.dp
+db/*.db
+
+.env
+.env.test
+
+/build

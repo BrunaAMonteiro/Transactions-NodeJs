@@ -1,7 +1,7 @@
 // tsx ==> só pra ambiente de desenvolvimento
 
 import { app } from './app.js'
-import { env } from './env'
+import { env } from './env/index.js'
 
 app
   .listen({
